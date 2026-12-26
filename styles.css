@@ -365,6 +365,47 @@ a {
   position: relative;
   padding-block: clamp(4.2rem, 8vw, 6.8rem);
   z-index: 10;
+  overflow: hidden;
+}
+
+/* Soft translucent botanical sunflower pattern across every section */
+.section::before,
+.hero-banner::before,
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg transform='translate(58 58) scale(0.95)'%3E%3Cpath d='M-22 24 C-34 10 -46 12 -52 28 C-40 34 -28 32 -22 24Z' fill='%23b6c47e'/%3E%3Cpath d='M22 22 C36 8 48 12 52 28 C40 34 28 30 22 22Z' fill='%23c4d08c'/%3E%3Cg fill='%23ebb434'%3E%3Cellipse rx='7' ry='22' transform='rotate(0) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(30) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(60) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(90) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(120) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(150) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(180) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(210) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(240) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(270) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(300) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(330) translate(0 -28)'/%3E%3C/g%3E%3Cg fill='%23f6cf5d'%3E%3Cellipse rx='6' ry='19' transform='rotate(15) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(45) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(75) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(105) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(135) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(165) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(195) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(225) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(255) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(285) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(315) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(345) translate(0 -25)'/%3E%3C/g%3E%3Ccircle r='15' fill='%238c5a22'/%3E%3Ccircle r='11' fill='%236f4518' opacity='0.55'/%3E%3Ccircle cx='-4' cy='-4' r='2' fill='%23c48e44'/%3E%3Ccircle cx='4' cy='-3' r='1.8' fill='%23c48e44'/%3E%3Ccircle cx='0' cy='4' r='1.8' fill='%23c48e44'/%3E%3Ccircle cx='-5' cy='3' r='1.5' fill='%23c48e44'/%3E%3Ccircle cx='5' cy='4' r='1.6' fill='%23c48e44'/%3E%3C/g%3E%3Cg transform='translate(168 168) scale(0.72) rotate(18)'%3E%3Cpath d='M-22 24 C-34 10 -46 12 -52 28 C-40 34 -28 32 -22 24Z' fill='%23b6c47e'/%3E%3Cg fill='%23ebb434'%3E%3Cellipse rx='7' ry='22' transform='rotate(0) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(30) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(60) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(90) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(120) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(150) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(180) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(210) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(240) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(270) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(300) translate(0 -28)'/%3E%3Cellipse rx='7' ry='22' transform='rotate(330) translate(0 -28)'/%3E%3C/g%3E%3Cg fill='%23f6cf5d'%3E%3Cellipse rx='6' ry='19' transform='rotate(15) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(45) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(75) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(105) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(135) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(165) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(195) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(225) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(255) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(285) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(315) translate(0 -25)'/%3E%3Cellipse rx='6' ry='19' transform='rotate(345) translate(0 -25)'/%3E%3C/g%3E%3Ccircle r='15' fill='%238c5a22'/%3E%3Ccircle r='11' fill='%236f4518' opacity='0.55'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 220px 220px;
+  opacity: 0.16;
+}
+
+.hero-banner::before {
+  opacity: 0.14;
+  z-index: 1;
+}
+
+/* Larger soft translucent sunflower silhouette peeking in bottom-left of banner */
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  left: -80px;
+  bottom: -95px;
+  width: 310px;
+  height: 310px;
+  pointer-events: none;
+  z-index: 1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 140'%3E%3Cg transform='translate(70 70)'%3E%3Cg fill='%23ebb434'%3E%3Cellipse rx='9' ry='28' transform='rotate(0) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(30) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(60) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(90) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(120) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(150) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(180) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(210) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(240) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(270) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(300) translate(0 -34)'/%3E%3Cellipse rx='9' ry='28' transform='rotate(330) translate(0 -34)'/%3E%3C/g%3E%3Cg fill='%23f7d463'%3E%3Cellipse rx='7' ry='24' transform='rotate(15) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(45) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(75) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(105) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(135) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(165) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(195) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(225) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(255) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(285) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(315) translate(0 -31)'/%3E%3Cellipse rx='7' ry='24' transform='rotate(345) translate(0 -31)'/%3E%3C/g%3E%3Ccircle r='20' fill='%238c5a22'/%3E%3Ccircle r='14' fill='%236f4518' opacity='0.5'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+  opacity: 0.24;
+}
+
+.section > .container,
+.site-footer > .container {
+  position: relative;
+  z-index: 2;
 }
 
 .section--cream {
@@ -2130,6 +2171,7 @@ a {
 .site-footer {
   position: relative;
   z-index: 10;
+  overflow: hidden;
   padding: 48px 0 56px;
   background: linear-gradient(180deg, #fff6c9 0%, #fae8a8 100%);
   border-top: 1.5px solid var(--border-soft);
@@ -2431,7 +2473,11 @@ dialog[open]:where(:not([data-closing])) {
   .washi-tape,
   .ambient-layer,
   .hero-blob,
-  .banner-sunrays {
+  .banner-sunrays,
+  .section::before,
+  .hero-banner::before,
+  .hero-banner::after,
+  .site-footer::before {
     display: none;
   }
 
