@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A pastel birthday keepsake website for Ajay, made with endless love by Akil."
+    />
+    <meta name="theme-color" content="#FFF6CC" />
+    <title>Happy Birthday, AJAY 💛 Akil</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Noto+Serif+Tamil:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Gentle floating pastel petals & sparkles (pausable) -->
+    <div class="ambient-layer" id="ambientLayer" aria-hidden="true"></div>
+    <!-- One-shot burst layer for hearts, kisses, and confetti -->
+    <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+
+    <!-- Compact floating header removed as requested for a clean banner experience -->
+
+    <main id="main">
+      <!-- ==================== 1. SUNLIT PASTEL YELLOW BIRTHDAY BANNER ==================== -->
+      <section class="hero-banner" id="top" aria-label="Birthday Banner">
+        <div class="banner-sunrays" aria-hidden="true"></div>
+        <div class="hero-blob hero-blob--lemon" aria-hidden="true"></div>
+        <div class="hero-blob hero-blob--honey" aria-hidden="true"></div>
+        <div class="hero-blob hero-blob--vanilla" aria-hidden="true"></div>
+
+        <div class="container banner-poster-grid">
+          <!-- Left: Editorial pastel-yellow birthday greeting -->
+          <div class="banner-poster-copy">
+            <p class="banner-kicker-script">
+              <span aria-hidden="true">🌻</span>
+              A sunny wish for my favorite person
+            </p>
+
+            <h1 class="banner-title">
+              <span class="banner-title-eyebrow">Happy Birthday</span>
+              <span class="banner-title-name">AJAY</span>
+            </h1>
+
+            <p class="banner-couple-ribbon">
+              <span aria-hidden="true">🌻</span>
+              <span>Ajay 💛 Akil</span>
+              <span aria-hidden="true">🐝</span>
+            </p>
+
+            <p class="banner-subtitle">
+              “My life was once withering, but you came into it and made it bloom
+              like a beautiful flower.”
+            </p>
+          </div>
+
+          <!-- Right: Framed sunlit yellow-tee memory card -->
+          <div class="banner-poster-visual">
+            <div class="banner-sunburst-badge" aria-hidden="true">
+              <span>My</span>
+              <strong>Sunshine</strong>
+              <span>🌻</span>
+            </div>
+
+            <figure class="banner-featured-card">
+              <span class="washi-tape washi-tape--honey" aria-hidden="true"></span>
+              <button
+                type="button"
+                class="photo-trigger"
+                data-photo-index="9"
+                aria-label="Open photo: Warm smiles & sunshine tee"
+              >
+                <img
+                  src="assets/photos/photo-10.jpeg"
+                  alt="Ajay smiling in a soft yellow t-shirt beside Akil in a warm rust embroidered kurta"
+                  width="1600"
+                  height="1200"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </button>
+              <figcaption>Happy Birthday, my Pattu 💛</figcaption>
+            </figure>
+
+            <span class="banner-float-emoji banner-float-emoji--bee" aria-hidden="true">🐝</span>
+            <span class="banner-float-emoji banner-float-emoji--sparkle" aria-hidden="true">✨</span>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#cake" aria-label="Scroll to birthday cake">
+          <span>Scroll down to your cake</span>
+          <span class="scroll-cue-arrow" aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <!-- ==================== 2. BIRTHDAY CAKE ==================== -->
+      <section class="section section--butter" id="cake" aria-labelledby="cake-heading">
+        <div class="container cake-section-inner">
+          <header class="section-header reveal">
+            <p class="section-kicker">Close Your Eyes</p>
+            <h2 class="section-title" id="cake-heading">Make a Birthday Wish</h2>
+          </header>
+
+          <div class="cake-card cake-card--featured reveal">
+            <p class="cake-kicker">A cake baked with love just for you ✨</p>
+
+            <!-- Tactile Pastel CSS Birthday Cake -->
+            <div class="cake-illustration cake-illustration--lg" id="cakeIllustration" data-lit="true">
+              <div class="candles" aria-hidden="true">
+                <div class="candle candle--1">
+                  <span class="flame"></span>
+                  <span class="smoke"></span>
+                  <span class="wick"></span>
+                </div>
+                <div class="candle candle--2">
+                  <span class="flame"></span>
+                  <span class="smoke"></span>
+                  <span class="wick"></span>
+                </div>
+                <div class="candle candle--3">
+                  <span class="flame"></span>
+                  <span class="smoke"></span>
+                  <span class="wick"></span>
+                </div>
+              </div>
+
+              <div class="cake-tier cake-tier--top">
+                <div class="icing-drip"></div>
+                <div class="sprinkles"></div>
+              </div>
+              <div class="cake-tier cake-tier--bottom">
+                <div class="icing-drip icing-drip--bottom"></div>
+                <span class="cake-badge-text">AJAY 💛</span>
+              </div>
+              <div class="cake-plate"></div>
+            </div>
+
+            <div class="cake-actions">
+              <button type="button" class="btn btn-primary" id="blowCandlesBtn">
+                <span aria-hidden="true">🕯️</span>
+                <span>Blow Out the Candles</span>
+              </button>
+              <button type="button" class="btn btn-secondary" id="relightBtn" hidden>
+                <span aria-hidden="true">✨</span>
+                <span>Relight &amp; Wish Again</span>
+              </button>
+            </div>
+
+            <div class="wish-reveal" id="wishReveal" role="status" aria-live="polite" hidden>
+              <strong>Happy Birthday, Pattu! 🎂💛</strong>
+              <p>
+                May every dream you carry bloom softly, and may our very next
+                celebration be right beside each other — forever yours, Akil 🌻🐝
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 3. LETTER + VOICE NOTE ==================== -->
+      <section class="section section--blush" id="letter" aria-labelledby="letter-heading">
+        <div class="container letter-wrapper">
+          <header class="section-header reveal">
+            <p class="section-kicker">Straight From My Heart</p>
+            <h2 class="section-title" id="letter-heading">A Letter for My Pattu</h2>
+          </header>
+
+          <div class="envelope-stage reveal">
+            <!-- Closed Envelope View -->
+            <div class="envelope-closed" id="envelopeClosed">
+              <div class="envelope-card">
+                <div class="envelope-flap" aria-hidden="true"></div>
+                <div class="envelope-stamp" aria-hidden="true">🌻</div>
+                <div class="envelope-address">
+                  <span class="envelope-to-label">To my dearest</span>
+                  <strong class="envelope-to-name">Ajay (Pattu)</strong>
+                  <span class="envelope-from">From your Akil 💛🐝</span>
+                </div>
+                <button
+                  type="button"
+                  class="wax-seal-btn"
+                  id="openLetterBtn"
+                  aria-expanded="false"
+                  aria-controls="letterPaper"
+                >
+                  <span class="wax-seal-heart" aria-hidden="true">💛</span>
+                  <span class="wax-seal-text">Tap to Open</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Open Letter Stationery View -->
+            <article
+              class="letter-paper"
+              id="letterPaper"
+              hidden
+              aria-label="Birthday letter from Akil to Ajay"
+            >
+              <div class="letter-paper-top">
+                <span class="letter-corner-flora" aria-hidden="true">🌻</span>
+                <span class="letter-postmark">With Endless Love · Akil 🐝</span>
+                <button
+                  type="button"
+                  class="letter-fold-btn"
+                  id="closeLetterBtn"
+                  aria-label="Fold letter back into envelope"
+                >
+                  Fold Envelope
+                </button>
+              </div>
+
+              <!-- VOICE NOTE PLAYER (Auto-starts when letter opens!) -->
+              <div class="voice-note-card" id="voiceNoteCard" aria-label="Voice note from Akil">
+                <audio id="voiceNoteAudio" preload="auto">
+                  <source src="assets/audio/voice-note.ogg" type="audio/ogg" />
+                </audio>
+
+                <div class="voice-note-top">
+                  <button
+                    type="button"
+                    class="voice-play-btn"
+                    id="voicePlayBtn"
+                    aria-label="Play Akil's voice note"
+                  >
+                    <span id="voicePlayIcon" aria-hidden="true">▶</span>
+                  </button>
+
+                  <div class="voice-note-info">
+                    <div class="voice-note-title-row">
+                      <span class="voice-note-title">🔊 Akil’s Birthday Voice Note</span>
+                      <span class="voice-waveform" id="voiceWaveform" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span>
+                      </span>
+                    </div>
+                    <p class="voice-note-status" id="voiceStatus" role="status" aria-live="polite"></p>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="voice-replay-btn"
+                    id="voiceReplayBtn"
+                    aria-label="Replay voice note from start"
+                    title="Replay"
+                  >
+                    ↺
+                  </button>
+                </div>
+
+                <div class="voice-progress-row">
+                  <span class="voice-time" id="voiceCurrentTime">0:00</span>
+                  <input
+                    type="range"
+                    class="voice-seek"
+                    id="voiceSeek"
+                    min="0"
+                    max="100"
+                    value="0"
+                    step="0.1"
+                    aria-label="Voice note progress"
+                  />
+                  <span class="voice-time" id="voiceDuration">0:00</span>
+                </div>
+              </div>
+
+              <div class="letter-content">
+                <p class="letter-heading-line">🌻 <strong>Ajay 💛 Akil 🐝</strong></p>
+
+                <p class="letter-salutation"><strong>Happy Birthday, Pattu!</strong> 💛🎂</p>
+
+                <p>
+                  You are a precious gift from God to me. ✨🥹 You are the reason
+                  behind my happiness. 😊 Thank you for coming into my life,
+                  Thangamee! 🤍😘🥰
+                </p>
+
+                <p>
+                  I'll always be with you through every situation, Chellamee. 💛✨ My
+                  first baby is you, Pattu! 👼🏻😘🥹 You are my cutie pie! 🤌🏻🥰
+                  You are my everything, Thangamee! 💫
+                </p>
+
+                <p>
+                  My life was once withering, but you came into it and made it bloom
+                  like a beautiful flower. 🌻🥹 You brought happiness, love, and so
+                  many beautiful feelings into my life. I never knew someone could
+                  become this important to me until you came into my life.
+                </p>
+
+                <p class="letter-highlight">
+                  <strong>
+                    The best decision I've ever made in my life is choosing you,
+                    Chittu! 🤌🏻✨
+                  </strong>
+                </p>
+
+                <p>
+                  No matter what problems come our way, whatever happens in life, or
+                  how difficult the situations get, I'll always be by your side. I'll
+                  support you, encourage you, hold your hand, and face every situation
+                  together with you. I'll never let you feel alone. Even when things
+                  aren't going well, remember that you have me. I'll always believe in
+                  you, stand with you, and choose you every single time. It's always
+                  going to be YOU and ME against everything, Pattu! 🥹🤍💛
+                </p>
+
+                <p>
+                  In a few more months, or almost in a year, our families will talk,
+                  and hopefully, we'll be together soon. 💛 I'm waiting for that
+                  beautiful day when the distance between us finally disappears and we
+                  can be together.
+                </p>
+
+                <p>
+                  I don't just want to celebrate your birthdays with you; I want to
+                  celebrate every single day of my life with you. I want to grow with
+                  you, achieve our dreams together, build our little world, and spend
+                  the rest of my life with you.
+                </p>
+
+                <p class="letter-highlight">
+                  One day, there will be no more long-distance wishes, no more missing
+                  each other, and no more waiting to hug or kiss. Just you and me,
+                  together, making all our dreams come true. 🥹💛
+                </p>
+
+                <p>
+                  <strong>Happy Birthday once again, my Pattu!</strong> 👼🏻✨
+                </p>
+
+                <p>
+                  May God bless you with all the happiness, success, and love in this
+                  world. I wish to be the person who makes you smile on your happiest
+                  days and gives you strength on your hardest days.
+                </p>
+
+                <p class="letter-signoff">
+                  <strong>I LOVE YOU SO MUCH, DA THANGAMEEEEE!</strong> 😘💛🌻
+                </p>
+
+                <p class="letter-signature">
+                  Forever yours,<br />
+                  <strong>Akil 💛</strong>
+                </p>
+              </div>
+
+              <!-- Sweet interactive hug & kiss bar -->
+              <div class="affection-bar" aria-label="Send love back">
+                <button type="button" class="affection-btn affection-btn--hug" id="sendHugBtn">
+                  <span aria-hidden="true">🤝</span>
+                  <span>Send a Hug</span>
+                  <span class="affection-count" id="hugCount">0</span>
+                </button>
+                <button type="button" class="affection-btn affection-btn--kiss" id="sendKissBtn">
+                  <span aria-hidden="true">😘</span>
+                  <span>Send a Kiss</span>
+                  <span class="affection-count" id="kissCount">0</span>
+                </button>
+                <button type="button" class="affection-btn affection-btn--heart" id="sendHeartBtn">
+                  <span aria-hidden="true">🌻</span>
+                  <span>Send a Flower</span>
+                  <span class="affection-count" id="flowerCount">0</span>
+                </button>
+              </div>
+              <p class="affection-status" id="affectionStatus" role="status" aria-live="polite"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 4. PHOTO GALLERY ==================== -->
+      <section class="section section--cream" id="gallery" aria-labelledby="gallery-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="section-kicker">Scrapbook of Us</p>
+            <h2 class="section-title" id="gallery-heading">Our Sweetest Photos</h2>
+          </header>
+
+          <!-- Filter buttons -->
+          <div class="filter-bar" role="group" aria-label="Filter photos">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+              All Moments <span class="filter-count">12</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="pink" aria-pressed="false">
+              Pastel Pink 🌼 <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="cafe" aria-pressed="false">
+              Garden Date 🍃 <span class="filter-count">3</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="yellow" aria-pressed="false">
+              Sunshine Selfies 🌻 <span class="filter-count">6</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="cozy" aria-pressed="false">
+              Cozy Night 🌙 <span class="filter-count">1</span>
+            </button>
+          </div>
+
+          <!-- Masonry-like pastel polaroid gallery -->
+          <div class="gallery-grid" id="galleryGrid">
+            <figure class="polaroid-card tilt-left reveal" data-category="pink" data-index="6">
+              <span class="washi-tape washi-tape--blush" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="6" aria-label="View photo: Looking right at my favorite person">
+                <div class="photo-frame photo-frame--tall">
+                  <img
+                    src="assets/photos/photo-07.jpeg"
+                    alt="Akil in a dusty-pink saree lovingly looking up at Ajay in a matching dusty-pink shirt"
+                    width="576"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Looking right at my favorite person</span>
+                <span class="cap-tag">Matching pink 🌼</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-soft reveal" data-category="cafe" data-index="5">
+              <span class="washi-tape washi-tape--mint" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="5" aria-label="View photo: Our green-wall café date">
+                <div class="photo-frame photo-frame--story">
+                  <img
+                    src="assets/photos/photo-06.jpeg"
+                    alt="Ajay in a red polo and Akil smiling with chin on hand at a wooden café table"
+                    width="720"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Our green-wall café date</span>
+                <span class="cap-tag">Garden date 🍃</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-right reveal" data-category="yellow" data-index="1">
+              <span class="washi-tape washi-tape--lavender" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="1" aria-label="View photo: Side by side, right where I belong">
+                <div class="photo-frame photo-frame--portrait">
+                  <img
+                    src="assets/photos/photo-02.jpeg"
+                    alt="Close-up selfie of Akil in a striped tee leaning close to Ajay in a yellow t-shirt"
+                    width="960"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Side by side, right where I belong</span>
+                <span class="cap-tag">Sunshine selfie 🌻</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-left reveal" data-category="pink" data-index="7">
+              <span class="washi-tape washi-tape--sky" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="7" aria-label="View photo: Two hearts in dusty rose">
+                <div class="photo-frame photo-frame--tall">
+                  <img
+                    src="assets/photos/photo-08.jpeg"
+                    alt="Ajay and Akil smiling straight at the camera in matching dusty-pink attire"
+                    width="576"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Two hearts in dusty rose</span>
+                <span class="cap-tag">Matching pink 🌼</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-soft reveal" data-category="cafe" data-index="4">
+              <span class="washi-tape washi-tape--peach" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="4" aria-label="View photo: Blooming right beside you">
+                <div class="photo-frame photo-frame--story">
+                  <img
+                    src="assets/photos/photo-05.jpeg"
+                    alt="Ajay in a red polo shirt and Akil in a sky-blue floral kurta standing in front of a botanical wall"
+                    width="900"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Blooming right beside you</span>
+                <span class="cap-tag">Garden date 🍃</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-left reveal" data-category="cozy" data-index="11">
+              <span class="washi-tape washi-tape--lavender" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="11" aria-label="View photo: Cozy lights & movie night">
+                <div class="photo-frame photo-frame--portrait">
+                  <img
+                    src="assets/photos/photo-12.jpeg"
+                    alt="Cozy low-light movie theater selfie of Akil and Ajay smiling close together"
+                    width="1200"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Cozy lights &amp; movie night</span>
+                <span class="cap-tag">Cozy night 🌙</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-right reveal" data-category="yellow" data-index="0">
+              <span class="washi-tape washi-tape--mint" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="0" aria-label="View photo: My handsome sunshine boy">
+                <div class="photo-frame photo-frame--portrait">
+                  <img
+                    src="assets/photos/photo-01.jpeg"
+                    alt="Selfie of Akil in a striped black-and-white tee with Ajay standing right behind in a yellow tee"
+                    width="960"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">My handsome sunshine boy</span>
+                <span class="cap-tag">Sunshine selfie 🌻</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-soft reveal" data-category="yellow" data-index="10">
+              <span class="washi-tape washi-tape--blush" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="10" aria-label="View photo: Every goodbye feels too soon">
+                <div class="photo-frame photo-frame--portrait">
+                  <img
+                    src="assets/photos/photo-11.jpeg"
+                    alt="Ajay with his backpack in a yellow tee next to Akil in a rust kurta smiling warmly"
+                    width="1200"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Every goodbye feels too soon</span>
+                <span class="cap-tag">Sunshine selfie 🌻</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-left reveal" data-category="cafe" data-index="8">
+              <span class="washi-tape washi-tape--sky" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="8" aria-label="View photo: Standing tall together">
+                <div class="photo-frame photo-frame--story">
+                  <img
+                    src="assets/photos/photo-09.jpeg"
+                    alt="Full standing portrait of Ajay and Akil smiling in front of the green leaf wall"
+                    width="900"
+                    height="1600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Standing tall together</span>
+                <span class="cap-tag">Garden date 🍃</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-right reveal" data-category="yellow" data-index="2">
+              <span class="washi-tape washi-tape--butter" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="2" aria-label="View photo: Pure comfort in one frame">
+                <div class="photo-frame photo-frame--portrait">
+                  <img
+                    src="assets/photos/photo-03.jpeg"
+                    alt="Sweet angled selfie of Akil and Ajay in yellow and striped tees"
+                    width="960"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Pure comfort in one frame</span>
+                <span class="cap-tag">Sunshine selfie 🌻</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-soft reveal" data-category="yellow" data-index="3">
+              <span class="washi-tape washi-tape--peach" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="3" aria-label="View photo: Close to you is my peace">
+                <div class="photo-frame photo-frame--portrait">
+                  <img
+                    src="assets/photos/photo-04.jpeg"
+                    alt="Close-up portrait of Akil leaning her head near Ajay while smiling warmly"
+                    width="960"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Close to you is my peace</span>
+                <span class="cap-tag">Sunshine selfie 🌻</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card tilt-right reveal" data-category="yellow" data-index="9">
+              <span class="washi-tape washi-tape--butter" aria-hidden="true"></span>
+              <button type="button" class="photo-trigger" data-photo-index="9" aria-label="View photo: Warm smiles & sunshine tee">
+                <div class="photo-frame photo-frame--landscape">
+                  <img
+                    src="assets/photos/photo-10.jpeg"
+                    alt="Ajay in a yellow t-shirt and Akil in a warm rust embroidered kurta taking a cheerful angled selfie"
+                    width="1600"
+                    height="1200"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </button>
+              <figcaption>
+                <span class="cap-title">Warm smiles &amp; sunshine tee</span>
+                <span class="cap-tag">Sunshine selfie 🌻</span>
+              </figcaption>
+            </figure>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FEATURED POEM ==================== -->
+      <section class="section section--sky" id="poem" aria-labelledby="poem-heading">
+        <div class="container poem-grid">
+          <div class="poem-frame reveal">
+            <span class="washi-tape washi-tape--blush" aria-hidden="true"></span>
+            <span class="washi-tape washi-tape--butter washi-tape--corner-right" aria-hidden="true"></span>
+            <button
+              type="button"
+              class="photo-trigger"
+              data-photo-index="12"
+              aria-label="Open full Tamil poem collage"
+            >
+              <img
+                src="assets/photos/photo-13.jpeg"
+                alt="Pastel collage of Ajay and Akil with the Tamil lines Nee En Alavillatha Vaanam Allava, Naan Un Karamvidaatha Megam Allava"
+                width="1080"
+                height="1350"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          </div>
+
+          <div class="poem-copy reveal">
+            <p class="section-kicker">Written in Our Stars</p>
+            <h2 class="section-title" id="poem-heading">Sky &amp; Cloud, Always</h2>
+
+            <blockquote class="tamil-quote" lang="ta">
+              <p>நீ என் அளவில்லாத வானம் அல்லவா</p>
+              <p>நான் உன் கரம்விடாத மேகம் அல்லவா</p>
+            </blockquote>
+
+            <p class="poem-translation">
+              “Aren’t you my boundless sky? Aren’t I the cloud that will never let
+              go of your hand?”
+            </p>
+
+            <p class="poem-reflection">
+              Even when miles sit between us, I carry you in every quiet moment. You
+              are my sky, my safe place, and the reason every morning feels warmer.
+            </p>
+
+            <!-- Song Player for Sky & Cloud, Always -->
+            <div class="voice-note-card poem-song-card" id="poemSongCard" aria-label="Sky and Cloud song player">
+              <audio id="poemSongAudio" preload="metadata" loop>
+                <source src="assets/audio/sky-cloud-song.mp4" type="audio/mp4" />
+              </audio>
+
+              <div class="voice-note-top">
+                <button
+                  type="button"
+                  class="voice-play-btn"
+                  id="poemPlayBtn"
+                  aria-label="Play our Sky & Cloud song"
+                >
+                  <span id="poemPlayIcon" aria-hidden="true">▶</span>
+                </button>
+
+                <div class="voice-note-info">
+                  <div class="voice-note-title-row">
+                    <span class="voice-note-title">🎶 Sky &amp; Cloud — Our Song</span>
+                    <span class="voice-waveform" id="poemWaveform" aria-hidden="true">
+                      <span></span><span></span><span></span><span></span><span></span>
+                      <span></span><span></span><span></span>
+                    </span>
+                  </div>
+                  <p class="voice-note-status" id="poemSongStatus" role="status" aria-live="polite"></p>
+                </div>
+
+                <button
+                  type="button"
+                  class="voice-replay-btn"
+                  id="poemReplayBtn"
+                  aria-label="Replay song from start"
+                  title="Replay"
+                >
+                  ↺
+                </button>
+              </div>
+
+              <div class="voice-progress-row">
+                <span class="voice-time" id="poemCurrentTime">0:00</span>
+                <input
+                  type="range"
+                  class="voice-seek"
+                  id="poemSeek"
+                  min="0"
+                  max="100"
+                  value="0"
+                  step="0.1"
+                  aria-label="Song progress"
+                />
+                <span class="voice-time" id="poemDuration">0:00</span>
+              </div>
+            </div>
+
+            <div class="poem-badge">
+              <span aria-hidden="true">☀️</span>
+              <span>Forever holding your hand — Ajay 💛 Akil</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROMISES & PET NAMES ==================== -->
+      <section class="section section--lavender" id="promises" aria-labelledby="promises-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="section-kicker">Until the Distance Disappears</p>
+            <h2 class="section-title" id="promises-heading">Our Road to Forever</h2>
+            <p class="section-desc">
+              Every promise I’m keeping warm for the day it’s finally just you and
+              me.
+            </p>
+          </header>
+
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <span class="timeline-dot timeline-dot--blush" aria-hidden="true">🌼</span>
+              <div class="timeline-card">
+                <span class="timeline-step">Chapter One</span>
+                <h3>Our Families Talk</h3>
+                <p>
+                  In a few more months, or almost a year, our families will talk, and
+                  everything we’ve prayed for will begin to fall gently into place.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <span class="timeline-dot timeline-dot--butter" aria-hidden="true">🎂</span>
+              <div class="timeline-card">
+                <span class="timeline-step">Chapter Two</span>
+                <h3>Every Birthday in Person</h3>
+                <p>
+                  No more screens between us — I’ll surprise you on every birthday,
+                  watch you smile up close, and give you all the happiness you
+                  deserve.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <span class="timeline-dot timeline-dot--mint" aria-hidden="true">🤝</span>
+              <div class="timeline-card">
+                <span class="timeline-step">Chapter Three</span>
+                <h3>Every Little Ordinary Day</h3>
+                <p>
+                  I don’t just want to celebrate your birthdays. I want to be beside
+                  you, hold your hands, and share every little happiness and sadness.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <span class="timeline-dot timeline-dot--sky" aria-hidden="true">💛</span>
+              <div class="timeline-card">
+                <span class="timeline-step">Forever &amp; Always</span>
+                <h3>Just You &amp; Me</h3>
+                <p>
+                  One day, no more long-distance wishes, no more missing each other —
+                  just you and me, together forever!
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <!-- Interactive little reasons flip/reveal notes -->
+          <div class="reasons-block">
+            <h3 class="reasons-heading">Tap a note to open a little reason I love you</h3>
+            <div class="reasons-grid">
+              <button type="button" class="reason-card reason-card--blush" aria-expanded="false">
+                <span class="reason-front">
+                  <span class="reason-icon" aria-hidden="true">✨</span>
+                  <span class="reason-num">01</span>
+                  <span class="reason-label">God’s Gift</span>
+                </span>
+                <span class="reason-back">
+                  You are a precious gift from God to me — thank you for choosing my heart.
+                </span>
+              </button>
+
+              <button type="button" class="reason-card reason-card--butter" aria-expanded="false">
+                <span class="reason-front">
+                  <span class="reason-icon" aria-hidden="true">🌻</span>
+                  <span class="reason-num">02</span>
+                  <span class="reason-label">You Made Me Bloom</span>
+                </span>
+                <span class="reason-back">
+                  My life was once withering, and your love turned it into a blooming garden.
+                </span>
+              </button>
+
+              <button type="button" class="reason-card reason-card--mint" aria-expanded="false">
+                <span class="reason-front">
+                  <span class="reason-icon" aria-hidden="true">🤝</span>
+                  <span class="reason-num">03</span>
+                  <span class="reason-label">Always Beside You</span>
+                </span>
+                <span class="reason-back">
+                  Through every storm and sunshine, I’ll stand right beside you, Chellamee.
+                </span>
+              </button>
+
+              <button type="button" class="reason-card reason-card--sky" aria-expanded="false">
+                <span class="reason-front">
+                  <span class="reason-icon" aria-hidden="true">🌟</span>
+                  <span class="reason-num">04</span>
+                  <span class="reason-label">My First Baby</span>
+                </span>
+                <span class="reason-back">
+                  Forever my cutie pie, my softest smile, and my sweetest Pattu!
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-names">🌻 Ajay 💛 Akil 🐝</p>
+        <p class="footer-quote">
+          “One day, no more long-distance wishes, no more missing each other, just
+          YOU and ME, together forever!” 🥹🤍💛
+        </p>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <!-- ==================== LIGHTBOX MODAL DIALOG ==================== -->
+    <dialog
+      id="photoDialog"
+      class="photo-dialog"
+      closedby="any"
+      aria-labelledby="dialogTitle"
+    >
+      <div class="dialog-shell">
+        <div class="dialog-header">
+          <div class="dialog-meta">
+            <h2 id="dialogTitle" class="dialog-title">Our Memory</h2>
+            <p class="dialog-counter" id="dialogCounter">1 / 13</p>
+          </div>
+          <form method="dialog">
+            <button
+              type="submit"
+              class="dialog-close"
+              id="dialogCloseBtn"
+              aria-label="Close photo viewer"
+              autofocus
+            >
+              ✕
+            </button>
+          </form>
+        </div>
+
+        <div class="dialog-body">
+          <button
+            type="button"
+            class="dialog-nav dialog-nav--prev"
+            id="dialogPrev"
+            aria-label="Previous photo"
+          >
+            ‹
+          </button>
+
+          <figure class="dialog-figure">
+            <img id="dialogImg" src="" alt="" />
+            <figcaption class="dialog-caption">
+              <span class="dialog-cap-tag" id="dialogTag"></span>
+              <p id="dialogNote"></p>
+            </figcaption>
+          </figure>
+
+          <button
+            type="button"
+            class="dialog-nav dialog-nav--next"
+            id="dialogNext"
+            aria-label="Next photo"
+          >
+            ›
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
